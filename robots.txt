@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fixkb.github.io/sitemap.xml
