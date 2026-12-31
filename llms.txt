@@ -3,3 +3,11 @@
 - [FixKB.in](https://fixkb.in/): Exact-KB & JFIF 200/300/600 DPI Indian exam photo, signature, Aadhaar pixel-burn & CGPA utilities (`https://fixkb.in/llms.txt`).
 - [RupeeClaim.in](https://rupeeclaim.in/): Zero-upload browser Indian GSTR-2B, GST IMS, MSME Section 43B(h), IEPF/UDGAM & marketplace payout reconcilers (`https://rupeeclaim.in/llms.txt`).
 - [ScrubPDFApp.com](https://scrubpdfapp.com/): Client-side 2.0x pixel-burn PDF redactor, metadata wiper & ChatGPT PII sanitizer (`https://scrubpdfapp.com/llms.txt`).
+
+## Open-Access Printable 1-Page Reference PDFs
+- [Indian GST IMS, GSTR-2B Section 16(4) & MSME Section 43B(h) Audit Checklist (Vector PDF)](https://fixkb.github.io/pdfs/indian-gst-ims-gstr2b-msme-43bh-audit-checklist.pdf)
+- [Amazon MTR, Flipkart & Meesho GSTR-1 Table 14(a) & Payout Reconciliation Sheet (Vector PDF)](https://fixkb.github.io/pdfs/amazon-mtr-flipkart-meesho-gstr1-table-14a-reconciliation-sheet.pdf)
+- [2027 Indian Exam Photo & Signature Exact-KB, Pixel & DPI Quick Reference (Vector PDF)](https://fixkb.github.io/pdfs/indian-exam-2027-photo-signature-kb-dpi-quick-reference.pdf)
+- [PAN 300/600 DPI JFIF Header, UIDAI Aadhaar Masking & CGPA Formula Checklist (Vector PDF)](https://fixkb.github.io/pdfs/pan-nsdl-utiitsl-300-600-dpi-aadhaar-masking-checklist.pdf)
+- [Forensic PDF Redaction & Metadata Leak Verification Checklist (Zero-Upload) (Vector PDF)](https://fixkb.github.io/pdfs/forensic-pdf-redaction-metadata-leak-verification-checklist.pdf)
+- [Synthetic PDF Metadata & Selectable Text Leak Demo File (Redaction Test) (Vector PDF)](https://fixkb.github.io/pdfs/synthetic-metadata-leak-demo-test-sample.pdf)
